@@ -58,7 +58,7 @@ export interface BaseProps {
   forwardedRef?:
     | React.RefCallback<SVGElement>
     | React.MutableRefObject<SVGElement | null>;
-  style?: Iterable<unknown>;
+  style?: unknown;
 
   // different tranform props
   gradientTransform?: TransformProps['transform'];
